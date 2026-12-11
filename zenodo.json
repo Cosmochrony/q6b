@@ -5,5 +5,5 @@
   "publication_type": "workingpaper",
   "zenodo_id": 19744005,
   "doi": "10.5281/zenodo.19744005",
-  "notes": "Version 2.1 aligns the description of Q6a with Q6a 2.3: Q6a defines gauge charges as fibre invariants, does not select the gauge group, and reads the connection and the Yang-Mills action as conditional on continuum hypotheses it does not prove. The results of Q6b are unchanged."
+  "notes": "Version 2.2 aligns the summary of Q6a with its current text: gauge charges are functions constant on the fibres of the projection, whose identification with conserved physical charges is open; the two continuum hypotheses do not determine a connection, which is supplied together with a structure group and representation; the Yang-Mills action is a structural motivation, not a derivation. The results of Q6b are unchanged."
 }
