@@ -5,5 +5,5 @@
   "publication_type": "workingpaper",
   "zenodo_id": 19744005,
   "doi": "10.5281/zenodo.19744005",
-  "notes": "Version 2.2 aligns the summary of Q6a with its current text: gauge charges are functions constant on the fibres of the projection, whose identification with conserved physical charges is open; the two continuum hypotheses do not determine a connection, which is supplied together with a structure group and representation; the Yang-Mills action is a structural motivation, not a derivation. The results of Q6b are unchanged."
+  "notes": "Version 2.2 aligns the summary of Q6a with Q6a 2.7: gauge charges are functions constant on the fibres of the projection, whose identification with conserved physical charges is open; the two continuum hypotheses do not determine a connection, which is supplied together with a structure group and representation; the Yang-Mills action is a structural motivation, not a derivation. The results of Q6b are unchanged."
 }
